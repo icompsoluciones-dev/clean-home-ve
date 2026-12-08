@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title description">
+  <title id="title">Clean Home Ve</title>
+  <desc id="description">Logotipo circular azul y blanco de Clean Home Ve</desc>
+  <circle cx="256" cy="256" r="244" fill="#07558a"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="#ffffff" stroke-width="12"/>
+  <circle cx="256" cy="256" r="206" fill="#ffffff" opacity="0.08"/>
+
+  <path d="M256 54c-18 46-35 72-35 106a35 35 0 0 0 70 0c0-34-17-60-35-106Z" fill="#83b1c1" stroke="#ffffff" stroke-width="7"/>
+  <path d="M179 188c-31 24-50 55-50 91 0 26 8 48 22 66" fill="none" stroke="#83b1c1" stroke-width="12" stroke-linecap="round"/>
+  <path d="M333 188c31 24 50 55 50 91 0 26-8 48-22 66" fill="none" stroke="#83b1c1" stroke-width="12" stroke-linecap="round"/>
+
+  <text x="256" y="294" fill="#ffffff" font-family="Manrope, Arial, sans-serif" font-size="92" font-weight="800" text-anchor="middle" letter-spacing="-5">Clean</text>
+  <text x="256" y="378" fill="#ffffff" font-family="Manrope, Arial, sans-serif" font-size="92" font-weight="800" text-anchor="middle" letter-spacing="-5">Home</text>
+  <text x="256" y="422" fill="#d6edf4" font-family="DM Sans, Arial, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="7">VE</text>
+</svg>
